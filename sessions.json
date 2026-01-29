@@ -1,0 +1,122 @@
+[
+  {
+    "SessionID": "fb0b297916522da10eea7efa25ac79c3156e1f3275b70c1c5aac78bc79ae8339",
+    "UserID": 1,
+    "Username": "test",
+    "LoginTime": "2026-01-28T14:33:04.4602368-05:00",
+    "LastActivity": "2026-01-28T14:33:04.4602368-05:00",
+    "ExpiresAt": "2026-01-29T14:33:04.4602368-05:00"
+  },
+  {
+    "SessionID": "e1c5298ba2a4b5e7806cb24b334c1e2fa6fc8ac9fc033df47a7608e08cb53ade",
+    "UserID": 1,
+    "Username": "test",
+    "LoginTime": "2026-01-28T14:34:44.2962108-05:00",
+    "LastActivity": "2026-01-28T14:34:44.2962108-05:00",
+    "ExpiresAt": "2026-01-29T14:34:44.2962108-05:00"
+  },
+  {
+    "SessionID": "21f02c06e0c6eff13423557970c90522d991947aa103f4b4544c4c22e9e32c43",
+    "UserID": 1,
+    "Username": "test",
+    "LoginTime": "2026-01-28T14:37:21.483883-05:00",
+    "LastActivity": "2026-01-28T14:37:21.483883-05:00",
+    "ExpiresAt": "2026-01-29T14:37:21.483883-05:00"
+  },
+  {
+    "SessionID": "d9fc58a2df8fd8807060eff439df31fcb81590896fa277aaff57c32b22b4e9d3",
+    "UserID": 1,
+    "Username": "test",
+    "LoginTime": "2026-01-29T08:10:51.804807-05:00",
+    "LastActivity": "2026-01-29T08:10:51.804807-05:00",
+    "ExpiresAt": "2026-01-30T08:10:51.804807-05:00"
+  },
+  {
+    "SessionID": "b7a3e409be869814502963156d639e3a3dfb05b7f4e147fd96a2a79125edeb06",
+    "UserID": 1,
+    "Username": "test",
+    "LoginTime": "2026-01-29T08:11:30.2766933-05:00",
+    "LastActivity": "2026-01-29T08:11:30.2766933-05:00",
+    "ExpiresAt": "2026-01-30T08:11:30.2766933-05:00"
+  },
+  {
+    "SessionID": "ad3abdfb3a205142f5b193c90a8f8a179c0e5ef9cfcf768b0998817bed60d5e0",
+    "UserID": 1,
+    "Username": "test",
+    "LoginTime": "2026-01-29T08:14:21.6647706-05:00",
+    "LastActivity": "2026-01-29T08:14:21.6647706-05:00",
+    "ExpiresAt": "2026-01-30T08:14:21.6647706-05:00"
+  },
+  {
+    "SessionID": "3a67f53a9141130662cd1c72d35ade947a3ef5b59dd6ec8459f12f7ce06fd7dc",
+    "UserID": 1,
+    "Username": "test",
+    "LoginTime": "2026-01-29T08:16:10.028083-05:00",
+    "LastActivity": "2026-01-29T08:16:10.028083-05:00",
+    "ExpiresAt": "2026-01-30T08:16:10.028083-05:00"
+  },
+  {
+    "SessionID": "5fbfc0e2e3c6a1989fa091c276980ccc89f9f74fdbd086ff6f301fb33af9cb2d",
+    "UserID": 1,
+    "Username": "test",
+    "LoginTime": "2026-01-29T08:18:34.6254788-05:00",
+    "LastActivity": "2026-01-29T08:18:34.6254788-05:00",
+    "ExpiresAt": "2026-01-30T08:18:34.6254788-05:00"
+  },
+  {
+    "SessionID": "56bf865de26d548464b0b551909daab311eb42e74338f5d2b29427d2008d1cb6",
+    "UserID": 1,
+    "Username": "test",
+    "LoginTime": "2026-01-29T08:20:32.2168109-05:00",
+    "LastActivity": "2026-01-29T08:20:32.2168109-05:00",
+    "ExpiresAt": "2026-01-30T08:20:32.2168109-05:00"
+  },
+  {
+    "SessionID": "ce8e5d43bd4f0472f2ea6c4f705b73ef3466c0fb13a1499d6f19a22f76138da0",
+    "UserID": 1,
+    "Username": "test",
+    "LoginTime": "2026-01-29T08:22:17.3272141-05:00",
+    "LastActivity": "2026-01-29T08:22:17.3272141-05:00",
+    "ExpiresAt": "2026-01-30T08:22:17.3272141-05:00"
+  },
+  {
+    "SessionID": "bcfa748f9a2646f40e513c752da55c1470a700aae0a6c9cef93a44b93efe0b22",
+    "UserID": 1,
+    "Username": "test",
+    "LoginTime": "2026-01-29T08:23:54.5066612-05:00",
+    "LastActivity": "2026-01-29T08:23:54.5066612-05:00",
+    "ExpiresAt": "2026-01-30T08:23:54.5066612-05:00"
+  },
+  {
+    "SessionID": "7931635a208e14996bf2b855cb52bd619f988bda89897747e022309ed76b7545",
+    "UserID": 1,
+    "Username": "test",
+    "LoginTime": "2026-01-29T08:26:18.0311045-05:00",
+    "LastActivity": "2026-01-29T08:26:18.0311045-05:00",
+    "ExpiresAt": "2026-01-30T08:26:18.0311045-05:00"
+  },
+  {
+    "SessionID": "fd914e60ac7d28929da4b3b66d7f5191f40cd8014cb9e6aa177ed210e638852f",
+    "UserID": 1,
+    "Username": "test",
+    "LoginTime": "2026-01-29T08:40:53.1810264-05:00",
+    "LastActivity": "2026-01-29T08:40:53.1810264-05:00",
+    "ExpiresAt": "2026-01-30T08:40:53.1810264-05:00"
+  },
+  {
+    "SessionID": "d87e6ca0714ecfd785979878c3f996e69c3829ec2823f5c7d2db703d4073a6df",
+    "UserID": 2,
+    "Username": "testtt",
+    "LoginTime": "2026-01-29T09:07:11.0054755-05:00",
+    "LastActivity": "2026-01-29T09:07:11.0054755-05:00",
+    "ExpiresAt": "2026-01-30T09:07:11.0054755-05:00"
+  },
+  {
+    "SessionID": "05d3ffbb15461e1d4184cda1c9ee1ddfe47f9285ab808c0a2be1a5ecf5b46861",
+    "UserID": 2,
+    "Username": "testtt",
+    "LoginTime": "2026-01-29T09:10:36.1975105-05:00",
+    "LastActivity": "2026-01-29T09:10:36.1975105-05:00",
+    "ExpiresAt": "2026-01-30T09:10:36.1975105-05:00"
+  }
+]

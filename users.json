@@ -1,0 +1,18 @@
+[
+  {
+    "ID": 1,
+    "Username": "test",
+    "PasswordHash": "$2a$10$vhLxv3xtUtWS8awzA2OteuVTuIrjd94DUmTgumfb0eeu/j/LxW222",
+    "CreatedAt": "2026-01-28T14:32:43.6599393-05:00",
+    "LastLogin": "2026-01-29T08:40:49.8725029-05:00",
+    "Verified": true
+  },
+  {
+    "ID": 2,
+    "Username": "testtt",
+    "PasswordHash": "$2a$10$X46FcNB30Bu0/h.hMLGFwundZZlDSyL7CQ.hJMGDN0gYropPWwBLy",
+    "CreatedAt": "2026-01-29T09:06:59.1549685-05:00",
+    "LastLogin": "2026-01-29T09:09:57.3912919-05:00",
+    "Verified": true
+  }
+]
